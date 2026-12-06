@@ -1,73 +1,53 @@
 ---
-title: "Grants"
-description-meta: "Grants"
-#page-layout: full
-#back-to-top-navigation: true
-title-block-banner: false
-css: /custom.css
+title: "Grants — Wei Fu"
+description-meta: "Research grants"
 ---
 
-## On-going Grants
+::::::: wrap
 
-**Evaluate the Quality of Care and Equity in Behavioral Health for the Kentucky Medicaid Population**\
-   Funding Agency: Kentucky Cabinet for Health and Family Services\
-   Budget: \$700,298\
-   Funding Period: 2024-2026\
-   Role: Co-PI, effort: 35%\
-   PI: Dr. Qi Zheng, University of Louisville\
+# Grants {.page-title}
 
-<center>
+[Externally funded research.]{.lead-muted}
 
-<hr style="width:50%">
+## Completed (3) {.lab}
 
-</center>
+:::: row2
+::: {}
+2024–2026
+:::
+::: {}
+[Evaluate the Quality of Care and Equity in Behavioral Health for the Kentucky Medicaid Population]{.ttl}
 
-## Submitted Grants
+[*Kentucky Cabinet for Health and Family Services* · \$700,298]{.fund}
 
-**A Multidimensional Framework for Assessing Occupational Mismatch Across the Life Course and Its Cognitive and Mental Health Consequences**\
-   Funding Agency: National Institutes of Health (R01)\
-   Budget: \$1,433,380\
-   Funding Period: 2026-2031\
-   Role: PI\
-   Site PI: Shin-Yi Chou (Lehigh U), Tzeng Jung-Ying (NC state), Pei-Chuan Ho, Li-San Wang (UPenn)\
+[**Co-PI** · PI: Qi Zheng, University of Louisville]{.role}
+:::
+::::
 
-<center>
+:::: row2
+::: {}
+2024
+:::
+::: {}
+[Identifying and Removing Barriers to Hepatitis C Treatment in Kentucky Medicaid Beneficiaries]{.ttl}
 
-<hr style="width:50%">
+[*Kentucky Cabinet for Health and Family Services*]{.fund}
 
-</center>
+[**Co-I** · PI: Bertis Little, University of Louisville]{.role}
+:::
+::::
 
-## Completed Grants
+:::: row2
+::: {}
+2023–2024
+:::
+::: {}
+[Understanding Behavioral Health Landscape and Feasibility of Mobile Crisis Interventions]{.ttl}
 
-**Understanding Behavioral Health Landscape and Feasibility of Mobile Crisis Interventions**\
-   Funding Agency: Kentucky Cabinet for Health and Family Services\
-   Budget: \$1,712,449.62\
-   Funding Period: 2023-2024\
-   Role: Co-I, effort: 11.3%\
-   PI: Dr. Brian Schaefer, University of Louisville\
+[*Kentucky Cabinet for Health and Family Services*]{.fund}
 
-<center>
+[**Co-I** · PI: Brian Schaefer, University of Louisville]{.role}
+:::
+::::
 
-<hr style="width:50%">
-
-</center>
-
-## Unfunded Grants
-
-**Evaluating Impact of Risk-Adjusted Payment Change in 2020 on ADRD Care in Medicare Advantage**\
-   Funding Agency: National Bureau of Economic Research\
-   Budget: \$103,323\
-   Submitted Time: 2024\
-   Role: PI\
-
-**Optimizing Kentucky’s Drug Control Strategies: An Evidence-Based Comparative Analysis of Community, Health Provider, and Government-led Policies**\
-   Funding Agency: Kentucky Cabinet for Health and Family Services\
-   Budget: \$804,634.48\
-   Submitted Time: 2023\
-   Role: PI\
-
-<center>
-
-<hr style="width:50%">
-
-</center>
+:::::::
