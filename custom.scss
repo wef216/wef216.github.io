@@ -108,6 +108,7 @@ h3 {
 }
 .bi { margin-right: 0.35rem; }
 
+h2.news-title { color: $journal; border-bottom-color: $journal; }
 .newsrow {
   margin-top: 0.8rem;
   p { margin: 0; padding: 0.4rem 0; font-size: 0.95rem; line-height: 1.5; display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
