@@ -109,6 +109,7 @@ h3 {
 }
 .hero-text {
   flex: 999 1 420px;
+  max-width: 720px;
   min-width: 0;
   .affil { line-height: 1.5; margin-bottom: 1.4rem; font-size: 0.95rem; }
   .affil strong { color: $ink; font-size: 1.06rem; }
