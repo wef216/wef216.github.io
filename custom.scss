@@ -49,7 +49,7 @@ a:hover { color: #0F2E57; text-decoration: underline; }
 
 /* ---------- Page container ---------- */
 .wrap {
-  max-width: 1120px;
+  max-width: 1320px;
   margin: 0 auto;
   padding: 3rem 2rem 2.5rem;
 }
@@ -89,24 +89,35 @@ h3 {
 .hero {
   display: flex;
   flex-wrap: wrap;
-  gap: 2.5rem 3.5rem;
+  gap: 2.5rem 2.4rem;
   align-items: flex-start;
 }
 .hero-photo {
-  flex: 0 1 320px;
+  flex: 0 1 280px;
   max-width: 100%;
   img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 0.9rem; }
   p { margin: 0; display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
   a { font-size: 0.9rem; font-weight: 600; line-height: 2.2; }
 }
 .hero-text {
-  flex: 999 1 440px;
+  flex: 999 1 420px;
   min-width: 0;
   .affil { line-height: 1.5; margin-bottom: 1.4rem; font-size: 0.95rem; }
   .affil strong { color: $ink; font-size: 1.06rem; }
   .affil a { font-weight: 600; }
 }
 .bi { margin-right: 0.35rem; }
+
+.hero-news {
+  flex: 1 1 230px;
+  max-width: 100%;
+  background: #F5F7FA;
+  border-radius: 4px;
+  padding: 1.2rem 1.3rem;
+  h2 { margin-top: 0; }
+  p { margin: 0.9rem 0 0; font-size: 0.88rem; line-height: 1.5; }
+  p strong { display: block; color: $ink; }
+}
 
 /* ---------- Home: interests, cards, columns ---------- */
 .grid4 {

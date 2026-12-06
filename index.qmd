@@ -29,6 +29,18 @@ I use causal inference methods with large administrative datasets: Medicare and 
 I came to health economics by an interdisciplinary route: a Ph.D. in economics from Lehigh University, postdoctoral training in human genetics at Penn's Perelman School of Medicine, and a first faculty position in public health at the University of Louisville.
 :::
 
+::: hero-news
+## News {.lab}
+
+**Nov 2026** Presenting at the APPAM Fall Research Conference in Boston.
+
+**May 2026** "Improving Fairness in Aging-Related AI" published in *The Gerontologist*.
+
+**Mar 2026** Risk adjustment for ADRD in Medicare Advantage published in *JAMA Network Open*.
+
+**Feb 2026** NIH grant expansion paper published in the *Journal of Population Economics*.
+:::
+
 ::::::
 
 ## Research interests {.lab}
@@ -119,18 +131,6 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 
 **B.A. in Economics** Huazhong University of Science and Technology\
 [2012]{.meta}
-:::
-
-::: {}
-## News {.lab}
-
-**Nov 2026** Presenting at the APPAM Fall Research Conference in Boston.
-
-**May 2026** "Improving Fairness in Aging-Related AI" published in *The Gerontologist*.
-
-**Mar 2026** Risk adjustment for ADRD in Medicare Advantage published in *JAMA Network Open*.
-
-**Feb 2026** NIH grant expansion paper published in the *Journal of Population Economics*.
 :::
 
 ::::::
