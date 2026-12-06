@@ -31,7 +31,14 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 
 ::::::
 
-## Research interests {.lab}
+## News {.lab .news-title}
+
+::: newsrow
+**Nov 2026** [Presenting at the APPAM Fall Research Conference in Boston.]{}
+
+:::
+
+## Research interests {.lab .news-title}
 
 ::: grid4
 **Substance use** [Opioid prescribing, OxyContin, community prevention]{}
@@ -43,7 +50,7 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 **Aging & dementia** [ADRD care in Medicare Advantage, genetic prediction, fair AI]{}
 :::
 
-## Selected publications {.lab}
+## Selected publications {.lab .news-title}
 
 :::::: cards
 
@@ -96,7 +103,7 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 :::::: cols3
 
 ::: {}
-## Positions {.lab}
+## Positions {.lab .news-title}
 
 **Assistant Professor of Economics** Rowan University\
 [Department of Political Science and Economics · 2026–]{.meta}
@@ -109,7 +116,7 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 :::
 
 ::: {}
-## Education {.lab}
+## Education {.lab .news-title}
 
 **Ph.D. in Economics** Lehigh University\
 [2020 · Advisor: Shin-Yi Chou]{.meta}
@@ -119,18 +126,6 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 
 **B.A. in Economics** Huazhong University of Science and Technology\
 [2012]{.meta}
-:::
-
-::: {}
-## News {.lab}
-
-**Nov 2026** Presenting at the APPAM Fall Research Conference in Boston.
-
-**May 2026** "Improving Fairness in Aging-Related AI" published in *The Gerontologist*.
-
-**Mar 2026** Risk adjustment for ADRD in Medicare Advantage published in *JAMA Network Open*.
-
-**Feb 2026** NIH grant expansion paper published in the *Journal of Population Economics*.
 :::
 
 ::::::
