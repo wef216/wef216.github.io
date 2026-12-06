@@ -1,89 +1,138 @@
 ---
-title: "Wei Fu, PhD"
-description-meta: "Wei Fu is a health economist."
+title: "Wei Fu — Health Economist"
+description-meta: "Wei Fu is a health economist at Rowan University."
 image: "files/profile/wei_fu.jpg"
-page-navigation: false
-toc: false
-#sidebar: false
-page-layout: full
-
-about:
-  id: hero-heading
-  template: trestles
-  image-width: 50%
-  links:
-#    - icon: globe
-#      text: UofLprofile
-#      href: https://louisville.edu/sphis/directory/wei-fu-phd
-#      target: _blank
-    - icon: envelope
-      text: E-mail
-      href: mailto:weifu@louisville.edu
-#    - icon: github
-#      text: Github
-#      href: https://github.com/drganghe
-#    - icon: twitter
-#      text: Twitter
-#      href: https://twitter.com/DrGangHe
-#    - icon: mastodon
-#      text: Mastodon
-#      href: https://mastodon.social/@hegang      
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com/in/weifu1991
-      target: _blank
-#    - icon: youtube
-#      text: YouTube
-#      href: https://www.youtube.com/@DrGangHe     
-#      target: _blank 
-    - text: "ORCID"   # use academic icons, "" are needed
-      href: https://orcid.org/0000-0002-0144-299X
-      target: _blank
-#    - text: "{{< ai clarivate >}} Web of Science"
-#      href: https://www.webofscience.com/wos/author/record/N-4549-2013  
-#      target: _blank
-#    - text: "{{< ai scopus >}} Scopus"
-#      href: https://www.scopus.com/authid/detail.uri?authorId=55607981900
-#      target: _blank
-    - text: "Google Scholar"
-      href: https://scholar.google.com/citations?user=m8-eoB8AAAAJ&hl=en
-      target: _blank
-#    - text: "{{< ai researchgate >}} Research Gate"
-#      href: https://www.researchgate.net/profile/Gang-He-19
-#      target: _blank
-
-listing:
-  - id: recent-posts
-    contents: 
-      - posts
-      - posts/post-links.yml
-    exclude:
-      title: "Participating APPAM 2024"
-    type: grid
-    max-items: 3
-#    image-height: 150px
-    page-size: 3 #set same as max-times to remove the page number setting
-    fields: [image, date, title, subtitle]
-    max-description-length: 75
-    sort: 
-      - "date desc"
-      - "title asc"
 ---
 
-::: {#hero-heading}
-<br> <br> <br> **Appointment:** Assistant professor of health economics in the [Department of Political Science and Economics](https://www.rowan.edu/ric-edelman-college/departments/polisci-econ/){.external target="_blank"}, Rowan University, New Jersey.
+::::::: wrap
 
-**Education:** Ph.D. in Economics from [Lehigh University](https://www2.lehigh.edu/){.external target="_blank"} in 2020.
+:::::: hero
 
-**Post-Doc trainings:** [Perelman School of Medicine](https://www.med.upenn.edu/){.external target="_blank"} at the University of Pennsylvania.
+::: hero-photo
+![](files/profile/wei_fu.jpg){fig-alt="Portrait of Wei Fu"}
 
-**Research Field:** Health Economics, Applied Microeconometrics.
-
-You can find my recent [CV](files/Wei-Fu-CV.pdf){.external target="_blank"} and [Papers](publications.qmd) here.
+[<i class="bi bi-file-earmark-text"></i>CV](files/Wei-Fu-CV.pdf){target="_blank"} [<i class="bi bi-mortarboard"></i>Google Scholar](https://scholar.google.com/citations?user=m8-eoB8AAAAJ&hl=en) [ORCID](https://orcid.org/0000-0002-0144-299X) [GitHub](https://github.com/wef216)
 :::
 
-## Recent News
-\[11/8/2026\]    I will attend the APPAM conference in Boston, November 2026.
-
-::: {#recent-posts}
+::: hero-text
+::: affil
+**Assistant Professor of Economics**\
+Department of Political Science and Economics\
+Rowan University, Glassboro, NJ, US\
+<i class="bi bi-envelope"></i>[fuwe\@rowan.edu](mailto:fuwe@rowan.edu)
 :::
+
+I'm a health economist at Rowan University. My research asks how social policy affects people's health — and how it could do more to improve it.
+
+I use causal inference methods with large administrative datasets: Medicare and Medicaid claims, child maltreatment reports (NCANDS), and nursing home staffing records (CMS Payroll-Based Journal). My work has appeared in the *Economic Journal*, the *Journal of Public Economics*, the *Journal of Health Economics*, the *Journal of Population Economics*, and *JAMA Network Open*, among others.
+
+I came to health economics by an interdisciplinary route: a Ph.D. in economics from Lehigh University, postdoctoral training in human genetics at Penn's Perelman School of Medicine, and a first faculty position in public health at the University of Louisville.
+:::
+
+::::::
+
+## Research interests {.lab}
+
+::: grid4
+**Substance use** [Opioid prescribing, OxyContin, community prevention]{}
+
+**Health care access** [Vaccination policy, abortion access, genomics funding]{}
+
+**Children & families** [Paid leave, housing, maltreatment, IPV]{}
+
+**Aging & dementia** [ADRD care in Medicare Advantage, genetic prediction, fair AI]{}
+:::
+
+## Selected publications {.lab}
+
+:::::: cards
+
+::::: card-pub
+::: jr
+[Economic Journal]{} [2024]{.yr}
+:::
+
+::: bd
+[Vaccination Policy, Delayed Care and Health Expenditures]{.ttl}
+
+[with Aslim, Liu, and Tekin]{.au}
+
+[[\[Published version\]](https://academic.oup.com/ej/article/134/664/3096/7701410) [\[NBER WP\]](https://www.nber.org/papers/w30139)]{.lk}
+:::
+:::::
+
+::::: card-pub
+::: jr
+[J. of Public Economics]{} [2025]{.yr}
+:::
+
+::: bd
+[From Syringes to Dishes: Improving Food Security through Vaccination]{.ttl}
+
+[with Aslim, Tekin, and You]{.au}
+
+[[\[Published version\]](https://www.sciencedirect.com/science/article/pii/S0047272725000908) [\[NBER WP\]](https://www.nber.org/papers/w31045)]{.lk}
+:::
+:::::
+
+::::: card-pub
+::: jr
+[JAMA Network Open]{} [2026]{.yr}
+:::
+
+::: bd
+[Risk Adjustment for Alzheimer Disease and Related Dementias in Medicare Advantage and Health Care Experiences]{.ttl}
+
+[with Qian, Karimi, Zarei, and Chen]{.au}
+
+[[\[Published version\]](https://doi.org/10.1001/jamanetworkopen.2026.1796)]{.lk}
+:::
+:::::
+
+::::::
+
+[All research →](publications.qmd){.more}
+
+:::::: cols3
+
+::: {}
+## Positions {.lab}
+
+**Assistant Professor of Economics** Rowan University\
+[Department of Political Science and Economics · 2026–]{.meta}
+
+**Assistant Professor of Health Economics** University of Louisville\
+[Health Management and Systems Sciences · 2023–2026]{.meta}
+
+**Postdoctoral Researcher** University of Pennsylvania\
+[Pathology and Laboratory Medicine · 2020–2023]{.meta}
+:::
+
+::: {}
+## Education {.lab}
+
+**Ph.D. in Economics** Lehigh University\
+[2020 · Advisor: Shin-Yi Chou]{.meta}
+
+**M.A. in Economics** Shanghai University of Finance and Economics\
+[2016]{.meta}
+
+**B.A. in Economics** Huazhong University of Science and Technology\
+[2012]{.meta}
+:::
+
+::: {}
+## News {.lab}
+
+**Nov 2026** Presenting at the APPAM Fall Research Conference in Boston.
+
+**May 2026** "Improving Fairness in Aging-Related AI" published in *The Gerontologist*.
+
+**Mar 2026** Risk adjustment for ADRD in Medicare Advantage published in *JAMA Network Open*.
+
+**Feb 2026** NIH grant expansion paper published in the *Journal of Population Economics*.
+:::
+
+::::::
+
+:::::::

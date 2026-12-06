@@ -1,75 +1,53 @@
 project:
   type: website
   output-dir: docs
-  
+  resources:
+    - CNAME
+
 # Meta
-description-meta: "Dr. Wei Fu is a health economist"
+description-meta: "Wei Fu is a health economist at Rowan University."
 author-meta: "Wei Fu"
 
 website:
-  title: "Wei Fu"
+  title: "WEI FU"
+  site-url: https://www.fu-wei.net
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
-#      - about.qmd
+    background: light
+    right:
+      - text: About
+        href: index.qmd
       - text: Research
         href: publications.qmd
-#        menu:
-#                - text: List of Publication
-#                  href: publications.qmd
-#                - text: Selected Papers
-#                  href: posts.qmd#category=paper
-#                - text: Commentary
-#                  href: posts.qmd#category=commentary
-#                - text: Awards
-#                  href: posts.qmd#category=award  
-#                - text: Grants
-#                  href: https://deeppolicylab.github.io/projects.html
-#                  target: _blank 
       - text: Grants
         href: grants.qmd
-#      - text: Teaching
-#        href: teaching.qmd
-
-
-    right: 
-      - text: CV
+      - text: Teaching
+        href: teaching.qmd
+      - text: "CV ↗"
         href: files/Wei-Fu-CV.pdf
-        target: _blank 
-      - icon: github
-        href: https://github.com/wef216
         target: _blank
-#      - text: "{{< fa brands bluesky >}}"
-#        href: https://bsky.app/profile/hegang.bsky.social
-#        target: _blank
-      - icon: twitter-x 
+  page-footer:
+    left: "© 2026 Wei Fu"
+    right:
+      - text: LinkedIn
+        href: https://linkedin.com/in/weifu1991
+      - text: X
         href: https://twitter.com/WeiFu1991
-        target: _blank        
-      - icon: rss
-        href: posts.xml
-        target: _blank
-  
-  page-navigation: true
-  
-  search:
-    location: navbar
-    type: textbox
-  
-  reader-mode: true
+      - text: GitHub
+        href: https://github.com/wef216
+
 format:
   html:
-    theme: cosmo
-    css: styles.css
-    toc: true
-    footnotes-hover: true
-    code-copy: true
-    code-link: true
-    code-overflow: wrap
-    fig-align: center
+    theme: [cosmo, custom.scss]
+    toc: false
+    page-layout: custom
+    title-block-style: none
     link-external-icon: false
     link-external-newwindow: true
     email-obfuscation: javascript
+    anchor-sections: false
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;500;600;700&display=swap">
 
 editor: visual
-

@@ -1,0 +1,126 @@
+---
+title: "Teaching — Wei Fu"
+description-meta: "Courses taught by Wei Fu"
+---
+
+::::::: wrap
+
+# Teaching {.page-title}
+
+[Microeconomics, health economics, econometrics, and quantitative methods for health services research — from first-year undergraduates to Ph.D. students.]{.lead-muted}
+
+## Rowan University · 2026– {.lab}
+
+:::: {.row2 .tight}
+::: {}
+Fall 2026
+:::
+::: {}
+[Introduction to Microeconomics]{.ttl} [Undergraduate]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Fall 2026
+:::
+::: {}
+[Health Economics]{.ttl} [Undergraduate]{.lv}
+:::
+::::
+
+## University of Louisville · 2023–2026 {.lab}
+
+:::: {.row2 .tight}
+::: {}
+Spring 2026
+:::
+::: {}
+[Independent Study]{.ttl} [Ph.D.]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Fall 2025
+:::
+::: {}
+[Statistical Analysis in Population Health]{.ttl} [Ph.D.]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Fall 2025
+:::
+::: {}
+[Health Services Research Methods II]{.ttl} [Ph.D.]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Spring 2024–2026
+:::
+::: {}
+[Health Services Research Methods I]{.ttl} [Ph.D.]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Spring 2025
+:::
+::: {}
+[Microeconomics]{.ttl} [Ph.D.]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Fall 2023
+:::
+::: {}
+[Population Health Quantitative Methods]{.ttl} [Graduate]{.lv}
+:::
+::::
+
+## Lehigh University · Adjunct lecturer · 2018–2021 {.lab}
+
+:::: {.row2 .tight}
+::: {}
+Spring 2021
+:::
+::: {}
+[Applied Econometrics]{.ttl} [Undergraduate & graduate, online]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Summer 2019
+:::
+::: {}
+[MBA Quantitative Elements]{.ttl} [Graduate]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+Spring 2019
+:::
+::: {}
+[Econometrics]{.ttl} [Undergraduate]{.lv}
+:::
+::::
+
+:::: {.row2 .tight}
+::: {}
+2018, 2019
+:::
+::: {}
+[Statistical Methods]{.ttl} [Undergraduate]{.lv}
+:::
+::::
+
+:::::::
