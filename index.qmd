@@ -38,7 +38,7 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 
 :::
 
-## Research interests {.lab}
+## Research interests {.lab .news-title}
 
 ::: grid4
 **Substance use** [Opioid prescribing, OxyContin, community prevention]{}
@@ -50,7 +50,7 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 **Aging & dementia** [ADRD care in Medicare Advantage, genetic prediction, fair AI]{}
 :::
 
-## Selected publications {.lab}
+## Selected publications {.lab .news-title}
 
 :::::: cards
 
@@ -103,7 +103,7 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 :::::: cols3
 
 ::: {}
-## Positions {.lab}
+## Positions {.lab .news-title}
 
 **Assistant Professor of Economics** Rowan University\
 [Department of Political Science and Economics · 2026–]{.meta}
@@ -116,7 +116,7 @@ I came to health economics by an interdisciplinary route: a Ph.D. in economics f
 :::
 
 ::: {}
-## Education {.lab}
+## Education {.lab .news-title}
 
 **Ph.D. in Economics** Lehigh University\
 [2020 · Advisor: Shin-Yi Chou]{.meta}
