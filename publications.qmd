@@ -18,11 +18,13 @@ description-meta: "Publications and working papers by Wei Fu"
 ### Economics journals (8) {#econ}
 
 ::: pub
-Capping the First Script: Initial Opioid Prescription Limits and Intimate Partner Violence
+[Capping the First Script: Initial Opioid Prescription Limits and Intimate Partner Violence](https://doi.org/10.1016/j.jhealeco.2026.103211)
 
 [**Wei Fu** and Ashley C. Bradford]{.au}
 
-[*Journal of Health Economics*, [conditionally accepted]{.st}]{.ven}
+[*Journal of Health Economics*, 2026, 103211]{.ven}
+
+[[\[Published version\]](https://doi.org/10.1016/j.jhealeco.2026.103211)]{.lk}
 
 [[Keywords]{.k}**Substance use** · opioid prescribing limits · intimate partner violence]{.kw}
 :::
